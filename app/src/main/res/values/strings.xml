@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Labirynt na płycie głównej</string>
+    <string name="choose_level">Wybierz płytę główną</string>
+    <string name="main_hint">Przechylaj telefon, żeby doprowadzić ładunek od złącza 12V do procesora. Omijaj otwory w laminacie, wirusy i przegrzaną strefę GPU.</string>
+    <string name="level_row">%1$d. %2$s (limit %3$d s)\nRekord: %4$s · %5$d pkt</string>
+    <string name="action_reset">Wyzeruj rekordy</string>
+    <string name="action_help">Zasady</string>
+    <string name="reset_title">Wyzerować rekordy?</string>
+    <string name="reset_message">Najlepsze czasy i wyniki wszystkich poziomów zostaną usunięte.</string>
+    <string name="reset_yes">Wyzeruj</string>
+    <string name="cancel">Anuluj</string>
+    <string name="help_title">Zasady</string>
+    <string name="help_text">• Przechyl telefon – kulka przyspiesza w stronę wychylenia i odbija się od elementów.\n• Czarny otwór = zwarcie, tracisz życie.\n• Pomarańczowa strefa wokół GPU spowalnia kulkę i co 15 s rośnie.\n• Brązowa kawa – ślisko, kulka słabo słucha sterowania.\n• Czerwone wirusy pojawiają się co 15 s – dotknięcie = utrata życia.\n• Kondensator: +10 pkt, radiator: 8 s odporności na przegrzanie, pasta: +1 życie.\n• Za dojście do CPU: 100 pkt + 5 pkt za każdą pozostałą sekundę + 20 pkt za życie.\n\nNa emulatorze: strzałki klawiatury albo przytrzymanie palca w miejscu, do którego ma się toczyć kulka.</string>
+    <string name="calibrate">Kalibruj</string>
+    <string name="calibrated">Obecne ustawienie telefonu = poziom</string>
+    <string name="no_sensor">Brak akcelerometru – steruj dotykiem lub strzałkami</string>
+    <string name="menu">Menu</string>
+    <string name="paused">Pauza</string>
+    <string name="paused_hint">Gra wstrzymana. Trzymaj telefon poziomo i wznów.</string>
+    <string name="resume">Wznów</string>
+    <string name="level_complete">Procesor zasilony!</string>
+    <string name="game_over">Spięcie – koniec gry</string>
+    <string name="time_up">Koniec czasu</string>
+    <string name="next_level">Następna płyta</string>
+    <string name="play_again">Jeszcze raz</string>
+    <string name="result_time">Czas: %1$s</string>
+    <string name="result_score">Punkty: %1$d</string>
+    <string name="best_time">Najlepszy czas: %1$s</string>
+    <string name="new_record">nowy rekord</string>
+    <string name="lives_left">Życia: %1$d/%2$d</string>
+    <string name="event_short">Zwarcie! −1 życie</string>
+    <string name="event_virus">Wirus! −1 życie</string>
+    <string name="event_new_virus">Pojawił się nowy wirus, GPU grzeje mocniej</string>
+    <string name="event_heatsink">Radiator – odporność na przegrzanie</string>
+    <string name="event_paste">Pasta termoprzewodząca – +1 życie</string>
+</resources>
